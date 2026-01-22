@@ -1,0 +1,436 @@
+{
+  "analyticsCode": "",
+  "basics": {
+    "name": "Angel Guerra Muñoz",
+    "label": "Ingeniero de Software",
+    "animated_main_label": "de Software",
+    "animated_secondary_initial_label": "Ingeniero",
+    "animated_secondary_final_label": "fullstack",
+    "image": "/angel.png",
+    "email": "anmolsingh51200@gmail.com",
+    "url": "https://anmol.pro",
+    "summary": "Apasionado por desarrollar soluciones tecnológicas e innovadoras, mi enfoque se orienta hacia el diseño, desarrollo, calidad y despliegue de aplicaciones y sistemas que operen de manera consistente en una variedad de plataformas, como Windows, Linux, macOS y dispositivos móviles. Dominar múltiples lenguajes de programación y frameworks me permite crear interfaces de usuario intuitivas y funcionales, manteniendo estándares de rendimiento y seguridad excepcionales. Aprovecho metodologías ágiles y las últimas herramientas tecnológicas para construir soluciones robustas y escalables. Siempre comprometido con la excelencia técnica y en superar las expectativas del cliente en cualquier plataforma.",
+    "theme": "platinum",
+    "location": {
+      "address": "Tulancingo de Bravo",
+      "city": "Hidalgo",
+      "countryCode": "MX",
+      "region": "Mexico"
+    },
+    "profiles": [
+      {
+        "network": "GitHub",
+        "icon": "mdi:github",
+        "color": "#929AAB",
+        "username": "AngelGM876",
+        "url": "https://github.com/AngelGM876"
+      },
+      {
+        "network": "Email",
+        "icon": "ri:mail-fill",
+        "color": "#D44638",
+        "username": "ag9190833",
+        "url": "mailto:ag9190833@gmail.com"
+      },  
+      {
+        "network": "GitHub Stars",
+        "icon": "ri:star-line",
+        "color": "#FBBC05",
+        "username": " ",
+        "url": " "
+      },
+      {
+        "network": "Whatsapp",
+        "icon": "ri:whatsapp-fill",
+        "color": "#25D366",
+        "username": "+52 7751131451",
+        "url": "https://wa.me/5277751131451"
+      }
+    ]
+  },
+  "work": [
+    {
+  "name": "INTEGRADORA (2023) MICRO-INFO",
+  "position": "Web Developer",
+  "location_type": "On-site",
+  "location": "MX",
+  "url": null,
+  "startDate": "2023-01-01",
+  "endDate": "2023-12-31",
+  "summary": "Proyecto de capacitación para operadores del transporte público mediante una aplicación web con módulos interactivos, orientados a la enseñanza de normas de tránsito, leyes de vialidad, manejo preventivo y señales de tránsito.",
+  "responsibilities": [
+    "Desarrollo de una aplicación web utilizando HTML, CSS y PHP.",
+    "Implementación de módulos interactivos para la capacitación de operadores de transporte público.",
+    "Integración de evaluaciones y sistemas de calificación para medir el aprendizaje.",
+    "Diseño de interfaces claras y accesibles para facilitar la comprensión del contenido.",
+    "Gestión de contenido informativo relacionado con normas y leyes de tránsito."
+  ],
+  "skills": {
+    "HTML5": "simple-icons:html5",
+    "CSS3": "simple-icons:css3",
+    "PHP": "simple-icons:php",
+    "Git": "simple-icons:git",
+    "GitHub": "simple-icons:github"
+  }
+},
+    {
+  "name": "HACKATHON (2023) COMBITA",
+  "position": "Web Developer",
+  "location_type": "On-site",
+  "location": "MX",
+  "url": null,
+  "startDate": "2023-01-01",
+  "endDate": "2023-12-31",
+  "summary": "Iniciativa enfocada en servir como intermediario de confianza para la contratación de oficios por parte de inmigrantes, brindando apoyo económico, reduciendo la desigualdad y garantizando transacciones seguras mediante una plataforma web.",
+  "responsibilities": [
+    "Desarrollo de una plataforma web utilizando HTML, CSS y Python.",
+    "Implementación de funcionalidades orientadas a la contratación segura de servicios.",
+    "Diseño de interfaces accesibles y enfocadas en la experiencia del usuario.",
+    "Integración de módulos de capacitación para mejorar habilidades laborales.",
+    "Colaboración en un entorno de hackathon para la entrega de una solución funcional en tiempo limitado."
+  ],
+  "skills": {
+    "HTML5": "simple-icons:html5",
+    "CSS3": "simple-icons:css3",
+    "Python": "simple-icons:python",
+    "Git": "simple-icons:git",
+    "GitHub": "simple-icons:github"
+  }
+}
+
+  ],
+  "education": [],
+  "certificates": [],
+  "skills": [
+  {
+    "name": "Python",
+    "icon": "simple-icons:python",
+    "level": "Intermediate",
+    "keywords": ["Programming Language", "Backend", "Scripting"]
+  },
+  {
+    "name": "JavaScript",
+    "icon": "simple-icons:javascript",
+    "level": "Advanced",
+    "keywords": ["Programming Language", "Frontend", "Backend", "Fullstack"]
+  },
+  {
+    "name": "TypeScript",
+    "icon": "simple-icons:typescript",
+    "level": "Intermediate",
+    "keywords": ["Programming Language", "Frontend", "Backend"]
+  },
+  {
+    "name": "Java",
+    "icon": "ri:java-line",
+    "level": "Intermediate",
+    "keywords": ["Programming Language", "Backend"]
+  },
+  {
+    "name": "Dart",
+    "icon": "simple-icons:dart",
+    "level": "Beginner",
+    "keywords": ["Programming Language", "Mobile Development"]
+  },
+
+  {
+    "name": "HTML5",
+    "icon": "simple-icons:html5",
+    "level": "Advanced",
+    "keywords": ["Web Development", "Frontend"]
+  },
+  {
+    "name": "CSS3",
+    "icon": "simple-icons:css3",
+    "level": "Advanced",
+    "keywords": ["Web Development", "Frontend", "Responsive Design"]
+  },
+  {
+    "name": "React",
+    "icon": "simple-icons:react",
+    "level": "Advanced",
+    "keywords": ["Web Development", "Frontend"]
+  },
+  {
+    "name": "Bootstrap",
+    "icon": "simple-icons:bootstrap",
+    "level": "Intermediate",
+    "keywords": ["Web Development", "Frontend", "CSS Framework"]
+  },
+  {
+    "name": "Tailwind CSS",
+    "icon": "simple-icons:tailwindcss",
+    "level": "Advanced",
+    "keywords": ["Web Development", "Frontend", "CSS Framework"]
+  },
+  {
+    "name": "Sass",
+    "icon": "simple-icons:sass",
+    "level": "Intermediate",
+    "keywords": ["Web Development", "CSS Preprocessor"]
+  },
+
+  {
+    "name": "FastAPI",
+    "icon": "simple-icons:fastapi",
+    "level": "Intermediate",
+    "keywords": ["Backend", "API", "Python"]
+  },
+  {
+    "name": "Node.js",
+    "icon": "simple-icons:nodedotjs",
+    "level": "Intermediate",
+    "keywords": ["Backend", "JavaScript", "Server"]
+  },
+  {
+    "name": "Express.js",
+    "icon": "simple-icons:express",
+    "level": "Intermediate",
+    "keywords": ["Backend", "Node.js", "API"]
+  },
+  {
+    "name": "Django",
+    "icon": "simple-icons:django",
+    "level": "Beginner",
+    "keywords": ["Backend", "Python"]
+  },
+  {
+    "name": "Flask",
+    "icon": "simple-icons:flask",
+    "level": "Beginner",
+    "keywords": ["Backend", "Python"]
+  },
+
+  {
+    "name": "Flutter",
+    "icon": "simple-icons:flutter",
+    "level": "Beginner",
+    "keywords": ["Mobile Development", "Cross Platform"]
+  },
+  {
+    "name": "React Native",
+    "icon": "simple-icons:react",
+    "level": "Beginner",
+    "keywords": ["Mobile Development", "JavaScript"]
+  },
+  {
+    "name": "Kotlin",
+    "icon": "simple-icons:kotlin",
+    "level": "Beginner",
+    "keywords": ["Mobile Development", "Android"]
+  },
+
+  {
+    "name": "MongoDB",
+    "icon": "simple-icons:mongodb",
+    "level": "Beginner",
+    "keywords": ["Database", "NoSQL"]
+  },
+  {
+    "name": "MySQL",
+    "icon": "simple-icons:mysql",
+    "level": "Beginner",
+    "keywords": ["Database", "SQL"]
+  },
+  {
+    "name": "PostgreSQL",
+    "icon": "simple-icons:postgresql",
+    "level": "Beginner",
+    "keywords": ["Database", "SQL"]
+  },
+  {
+    "name": "SQLite",
+    "icon": "simple-icons:sqlite",
+    "level": "Beginner",
+    "keywords": ["Database", "Embedded"]
+  },
+  {
+    "name": "Firebase",
+    "icon": "simple-icons:firebase",
+    "level": "Beginner",
+    "keywords": ["Backend", "Database", "Auth"]
+  },
+
+  {
+    "name": "Docker",
+    "icon": "simple-icons:docker",
+    "level": "Intermediate",
+    "keywords": ["DevOps", "Containers"]
+  },
+  {
+    "name": "Google Cloud",
+    "icon": "simple-icons:googlecloud",
+    "level": "Beginner",
+    "keywords": ["Cloud", "Deployment"]
+  },
+  {
+    "name": "Heroku",
+    "icon": "simple-icons:heroku",
+    "level": "Beginner",
+    "keywords": ["Cloud", "Deployment"]
+  },
+  {
+    "name": "Apache",
+    "icon": "simple-icons:apache",
+    "level": "Beginner",
+    "keywords": ["Web Server"]
+  },
+
+  {
+    "name": "GitHub",
+    "icon": "simple-icons:github",
+    "level": "Advanced",
+    "keywords": ["Version Control", "Collaboration"]
+  },
+  {
+    "name": "Git",
+    "icon": "simple-icons:git",
+    "level": "Advanced",
+    "keywords": ["Version Control"]
+  },
+  {
+    "name": "VS Code",
+    "icon": "simple-icons:visualstudiocode",
+    "level": "Advanced",
+    "keywords": ["IDE", "Development"]
+  },
+  {
+    "name": "Postman",
+    "icon": "simple-icons:postman",
+    "level": "Intermediate",
+    "keywords": ["API", "Testing"]
+  },
+  {
+    "name": "Figma",
+    "icon": "simple-icons:figma",
+    "level": "Intermediate",
+    "keywords": ["UI", "Design"]
+  },
+  {
+    "name": "JSON",
+    "icon": "simple-icons:json",
+    "level": "Advanced",
+    "keywords": ["Data", "Configuration"]
+  }
+],
+  "languages": [
+    {
+      "language": "Spanish",
+      "fluency": "Native speaker"
+    },
+    {
+      "language": "English",
+      "fluency": "Intermediate"
+    }
+  ],
+  "projects": [
+    {
+      "name": "shop-app",
+      "isActive": true,
+      "description": "Aplicación móvil desarrollada en Flutter para la compra y venta de una amplia variedad de productos, ofreciendo transacciones seguras y una experiencia de usuario fluida y accesible.",
+      "highlights": [
+        "Compra y venta de productos",
+        "Transacciones seguras",
+        "Experiencia de usuario intuitiva",
+        "Diseño accesible y fluido"
+      ],
+      "stack": {
+      "Flutter": "simple-icons:flutter",
+      "Dart": "simple-icons:dart",
+      "Firebase": "simple-icons:firebase"
+    },
+      "url": ""
+}
+,
+{
+  "name": "daily-facts-pwa",
+  "isActive": true,
+  "description": "Progressive Web App desarrollada con HTML y CSS que muestra un dato curioso diferente cada día y almacena la información en un archivo CSV para su persistencia y consulta local.",
+  "highlights": [
+    "Dato curioso diario",
+    "Funciona como PWA (instalable)",
+    "Almacenamiento de datos en CSV",
+    "Interfaz simple y ligera"
+  ],
+  "stack": {
+    "HTML": "simple-icons:html5",
+    "CSS": "simple-icons:css3",
+    "PWA": "simple-icons:pwa",
+    "CSV": "mdi:file-delimited"
+  },
+  "url": "https://datos-curiosos-vwsh.vercel.app/"
+},
+    {
+  "name": "control-despensa-precios",
+  "isActive": true,
+  "description": "Aplicación web desarrollada con Flask para llevar el control de la compra de despensa y la variación de precios, permitiendo la gestión de productos y tiendas mediante operaciones CRUD, con almacenamiento en una base de datos MySQL.",
+  "highlights": [
+    "Gestión de productos por SKU",
+    "Administración de tiendas (nombre, dirección y ubicación)",
+    "Operaciones CRUD completas",
+    "Interfaz web con plantillas Jinja2",
+    "Control de inventario y variación de precios"
+  ],
+  "stack": {
+    "Python": "simple-icons:python",
+    "Flask": "simple-icons:flask",
+    "HTML": "simple-icons:html5",
+    "CSS": "simple-icons:css3",
+    "MySQL": "simple-icons:mysql"
+  },
+  "url": ""
+},
+    {
+  "name": "100-mexicanos-dijeron",
+  "isActive": true,
+  "description": "Juego interactivo inspirado en \"100 Mexicanos Dijeron\", desarrollado con HTML, CSS y JavaScript, que utiliza SQLite para almacenar preguntas, respuestas y puntajes de manera persistente.",
+  "highlights": [
+    "Juego interactivo tipo trivia",
+    "Gestión de preguntas y respuestas",
+    "Sistema de puntajes persistente",
+    "Interfaz dinámica y responsiva"
+  ],
+  "stack": {
+    "HTML": "simple-icons:html5",
+    "CSS": "simple-icons:css3",
+    "JavaScript": "simple-icons:javascript",
+    "SQLite": "simple-icons:sqlite"
+  },
+  "url": ""
+},
+    {
+  "name": "VR-tour",
+  "isActive": true,
+  "description": "Aplicación móvil desarrollada con React Native para universidad que ofrece una experiencia de realidad virtual mediante videos 360°, permitiendo recorrer las aulas de la carrera de Derecho, la biblioteca y las áreas verdes de forma inmersiva.",
+  "highlights": [
+    "Recorridos virtuales con videos 360°",
+    "Visualización inmersiva de aulas de Derecho",
+    "Exploración de biblioteca y áreas verdes",
+    "Aplicación orientada a nuevos estudiantes"
+  ],
+  "stack": {
+    "React Native": "simple-icons:react",
+    "JavaScript": "simple-icons:javascript"
+  },
+  "url": ""
+},
+    {
+  "name": "CLEAN-UP",
+  "isActive": true,
+  "description": "Aplicación móvil desarrollada en React Native que utiliza la API de Google Maps para la localización y el reporte de basura en espacios naturales, dirigida a personas que practican senderismo, escalada o running, ofreciendo recompensas por contribuir a la limpieza del entorno.",
+  "highlights": [
+    "Geolocalización con Google Maps",
+    "Reporte de basura en tiempo real",
+    "Enfoque en actividades al aire libre (running, escalada, senderismo)",
+    "Sistema de recompensas por recolección"
+  ],
+  "stack": {
+    "React Native": "simple-icons:react",
+    "Google Maps API": "simple-icons:googlemaps",
+    "JavaScript": "simple-icons:javascript",
+    "Firebase": "simple-icons:firebase"
+  },
+  "url": ""
+}
+  ]
+}
